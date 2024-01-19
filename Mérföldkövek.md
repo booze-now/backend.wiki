@@ -1,0 +1,11 @@
+- modellek, kontrollerek, migrációk, factory-k, seederek, tesztek létrehozása
+- az összes api végpont üresen, (az egyszerűbb modellek kidolgozhatók)
+- az összes show/view requestek manuálisan generált adatokkal térjen vissza
+- az összes store, update, delete request 200 v. 201 státusszal térjen vissza
+- az összes show/view requestek adatbázisból vett adatokkal térjen vissza
+- az összes store, update, delete feldolgozza a kérést, és a mentés státuszával térjen vissza
+- legyenek validálások
+- felhasználókezelés: login/logout
+- route-ok védelme (auth)
+- felhasználókezelés: profil APIk
+- fizetés
