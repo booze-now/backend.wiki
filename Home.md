@@ -2,5 +2,5 @@
 
 ## Tartalomjegyzék
 
-[[Modellek ‐ Kontrollerek]]
+[[Modellek ‐ Kontrollerek]]  
 [[Mérföldkövek]]
