@@ -1,4 +1,4 @@
-- ~repository létrehozása~, (2024-01-20)
+- ~repository létrehozása~, (2024-01-19)
 - ~modellek létrehozása~, (2024-01-20)
 - ~migrációk létrehozása~, (2024-01-20)
 - kontrollerek létrehozása,
