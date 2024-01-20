@@ -1,5 +1,6 @@
-- ~modellek létrehozása~, 
-- ~migrációk létrehozása~,
+- ~repository létrehozása~, (2024-01-20)
+- ~modellek létrehozása~, (2024-01-20)
+- ~migrációk létrehozása~, (2024-01-20)
 - kontrollerek létrehozása,
 - factory-k létrehozása,
 - seederek létrehozása,
