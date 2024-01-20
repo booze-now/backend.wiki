@@ -1,10 +1,11 @@
-- ~repository létrehozása~, (2024-01-19)
-- ~modellek létrehozása~, (2024-01-20)
-- ~migrációk létrehozása~, (2024-01-20)
-- kontrollerek létrehozása,
-- factory-k létrehozása,
-- seederek létrehozása,
+- ~repository létrehozása~ (2024-01-19)
+- ~modellek létrehozása~ (2024-01-20)
+- ~migrációk létrehozása~ (2024-01-20)
+- factory-k létrehozása
+- seederek létrehozása
 - tesztek létrehozása
+- kontrollerek létrehozása
+- route-ok létrehozása
 - az összes api végpont üresen, (az egyszerűbb modellek kidolgozhatók)
 - az összes show/view requestek manuálisan generált adatokkal térjen vissza
 - az összes store, update, delete request 200 v. 201 státusszal térjen vissza
