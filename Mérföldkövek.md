@@ -1,6 +1,7 @@
 - ~repository létrehozása~ (2024-01-19)
 - ~modellek létrehozása~ (2024-01-20)
 - ~migrációk létrehozása~ (2024-01-20)
+- modell Eloquent relációk létrehozása
 - factory-k létrehozása
 - seederek létrehozása
 - tesztek létrehozása
