@@ -1,4 +1,9 @@
-- modellek, kontrollerek, migrációk, factory-k, seederek, tesztek létrehozása
+- ~modellek létrehozása~, 
+- ~migrációk létrehozása~,
+- kontrollerek létrehozása,
+- factory-k létrehozása,
+- seederek létrehozása,
+- tesztek létrehozása
 - az összes api végpont üresen, (az egyszerűbb modellek kidolgozhatók)
 - az összes show/view requestek manuálisan generált adatokkal térjen vissza
 - az összes store, update, delete request 200 v. 201 státusszal térjen vissza
